@@ -1,0 +1,22 @@
+Rep: Great to be back with Apex Climate Control. Let's finalize the configuration today.
+Client: Perfect. We've got our dispatcher Maria on the line too.
+Rep: Let's confirm emergency routing first.
+Client: On-call tech number is still 512-555-0231. No change.
+Rep: Office hours, any updates?
+Client: We actually extended Friday hours to 7 PM starting last month. So Monday through Thursday 7:30 AM to 6 PM, Friday 7:30 AM to 7 PM, Saturday 8 AM to noon.
+Rep: Noted. Can you be more specific about the emergency definition?
+Client: So our official policy is: no heat when outdoor temps are below 40 degrees, or AC failure when temps are above 95 degrees. That's regardless of who's in the home — we updated our policy.
+Rep: Any new services since the demo?
+Client: Yes, we now offer indoor air quality assessments. That's a new line we're pushing this year.
+Rep: How should the AI greet callers?
+Client: "Thank you for calling Apex Climate Control, Austin's comfort specialists. This is our virtual assistant. How can I help you today?"
+Rep: For call transfers, warm or cold?
+Client: Warm please. For emergencies, say "I have a customer with a heating or cooling emergency, transferring you now."
+Rep: And transfer failure?
+Client: Tell them our on-call dispatcher will call back within 20 minutes. Don't say 15, it's 20.
+Rep: What data should we collect for Housecall Pro logging?
+Client: Customer name, phone, address, equipment type — like furnace, central AC, heat pump — and a description of the issue.
+Rep: Got it. Any restrictions on call types the AI shouldn't handle?
+Client: Anything about warranty claims or billing — those go straight to the office manager, not the AI.
+Rep: We'll have the configuration ready by end of week.
+Client: Perfect, thank you.

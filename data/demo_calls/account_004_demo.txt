@@ -1,0 +1,18 @@
+Rep: Hi, thanks for the call. Can you introduce your company?
+Client: Sure — we're AquaGuard Sprinkler Systems. We do sprinkler installation, testing, and inspection for commercial properties in the Phoenix area.
+Rep: Great. What's the biggest challenge with your current phone handling?
+Client: We miss a lot of after-hours calls. Commercial properties have issues outside business hours and they can't reach us fast enough.
+Rep: What counts as an emergency for you?
+Client: Active sprinkler leak, a suppression system that's showing a fault, or a system that's been physically damaged. Those all need a tech on site fast.
+Rep: What's the emergency routing?
+Client: We have an answering service right now but we want to move to direct routing. Emergency line is 602-555-0420.
+Rep: And routine calls?
+Client: Office is 602-555-0401. Hours are Monday through Friday, 7 AM to 4 PM.
+Rep: Do you have an office address?
+Client: Yeah, 8900 East Thomas Road, Scottsdale, AZ 85251.
+Rep: Any job management tools?
+Client: We're looking at Jobber but haven't committed yet. Right now it's mostly spreadsheets and a shared calendar.
+Rep: Okay, we'll note that. After-hours non-emergency?
+Client: Collect name, number, and brief description of the issue. We'll call back in the morning.
+Rep: What information do you need collected for every call?
+Client: Name, phone number, property address, and the type of system — wet pipe, dry pipe, whatever they know.

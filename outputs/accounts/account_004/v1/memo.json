@@ -1,0 +1,26 @@
+{
+  "account_id": "account_004",
+  "version": "v1",
+  "generated_at": "2026-03-06T07:36:37.217498Z",
+  "company_name": "AquaGuard Sprinkler Systems",
+  "business_hours": "Monday through Friday, 7 AM to 4 PM",
+  "office_address": "8900 East Thomas Road, Scottsdale, AZ 85251",
+  "services_supported": [
+    "sprinkler inspection",
+    "sprinkler repair",
+    "emergency response",
+    "new installation"
+  ],
+  "emergency_definition": "Client: Active sprinkler leak, a suppression system that's showing a fault, or a system that's been physically damaged.",
+  "emergency_routing_rules": "602-555-0420",
+  "non_emergency_routing_rules": "602-555-0401",
+  "call_transfer_rules": [],
+  "integration_constraints": [
+    "Client: We're looking at Jobber but haven't committed yet.",
+    "Right now it's mostly spreadsheets and a shared calendar."
+  ],
+  "after_hours_flow_summary": "Client: We miss a lot of after-hours calls. Commercial properties have issues outside business hours and they can't reach us fast enough. After-hours non-emergency?",
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [],
+  "notes": []
+}

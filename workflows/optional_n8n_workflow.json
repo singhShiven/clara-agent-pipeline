@@ -1,0 +1,52 @@
+{
+  "_comment": "Optional n8n workflow for automated pipeline triggering. Import into n8n via Workflows > Import. Requires n8n self-hosted or cloud instance.",
+  "name": "Clara Agent Pipeline Trigger",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "cronExpression", "expression": "0 9 * * 1-5" }] }
+      },
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [240, 300],
+      "notes": "Runs weekdays at 9 AM. Adjust cron as needed."
+    },
+    {
+      "parameters": {
+        "command": "cd /path/to/clara-agent-pipeline && python run_pipeline.py >> logs/pipeline.log 2>&1"
+      },
+      "name": "Run Pipeline",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [460, 300],
+      "notes": "Update the cd path to match your deployment directory."
+    },
+    {
+      "parameters": {
+        "fromEmail": "pipeline@yourdomain.com",
+        "toEmail": "team@yourdomain.com",
+        "subject": "Clara Pipeline — Daily Run Complete",
+        "text": "The Clara Agent Pipeline completed its daily run. Check outputs/accounts/ for new or updated configurations."
+      },
+      "name": "Notify Team",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 1,
+      "position": [680, 300],
+      "notes": "Configure SMTP credentials in n8n Credentials settings."
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": { "main": [[{ "node": "Run Pipeline", "type": "main", "index": 0 }]] },
+    "Run Pipeline":     { "main": [[{ "node": "Notify Team",  "type": "main", "index": 0 }]] }
+  },
+  "settings": {},
+  "_setup_instructions": [
+    "1. Install n8n: npm install -g n8n",
+    "2. Start n8n: n8n start",
+    "3. Import this file via the n8n UI: Workflows > Import From File",
+    "4. Update the 'command' in 'Run Pipeline' node to point to your local project path",
+    "5. Configure SMTP credentials in n8n for the email notification node",
+    "6. Activate the workflow"
+  ]
+}

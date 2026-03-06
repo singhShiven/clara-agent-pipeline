@@ -1,0 +1,18 @@
+Rep: Thanks for joining today. Tell me about Sentinel Fire and Safety.
+Client: We're a full-service fire and safety contractor based in Atlanta. We handle fire alarms, suppression systems, emergency lighting, and we recently added HVAC maintenance.
+Rep: That's a broad scope. How do you manage incoming calls today?
+Client: Honestly, not great. We have a receptionist during the day and an answering machine after hours. We lose a lot of emergency calls overnight.
+Rep: What qualifies as an emergency in your world?
+Client: Fire alarm activation, suppression system failure, emergency exit lighting going down — because that's a code violation — and total HVAC failure at a facility. Those are all emergencies.
+Rep: What does your current emergency routing look like?
+Client: We have a 24/7 dispatch line: 404-555-0560. That's the one we want the AI to transfer to.
+Rep: And for routine calls?
+Client: Office number is 404-555-0540. We're open Monday through Friday 8 AM to 5 PM.
+Rep: Do you have an address on file?
+Client: 2200 Peachtree Road NW, Atlanta, GA 30309.
+Rep: Any software systems?
+Client: We're on FieldEdge for dispatch and service management. It's integrated with QuickBooks.
+Rep: What should happen for after-hours non-emergencies?
+Client: Collect name, number, and the issue description. Tell them we'll call back the next business day. Don't try to troubleshoot anything.
+Rep: Any particular call types you're concerned about?
+Client: Occasionally we get calls about AHJ violations and code compliance questions. Those should go to our compliance officer, not general dispatch.

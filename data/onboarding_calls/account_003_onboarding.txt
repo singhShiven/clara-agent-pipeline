@@ -1,0 +1,22 @@
+Rep: Welcome to the Bright Line Electrical onboarding. Let's lock in the final setup.
+Client: Ready to go. Our office manager Jake is on too.
+Rep: Emergency line — still 720-555-0340?
+Client: Correct, no change there.
+Rep: Office line and hours?
+Client: Office line is still 720-555-0301. Hours are the same, Monday through Friday 7 AM to 4:30 PM.
+Rep: For the emergency definition, any refinements?
+Client: Yes. We want to add carbon monoxide alarm activations to the emergency list. Turns out we handle those too and they were getting classified as non-emergencies.
+Rep: Added. Any new services since the demo call?
+Client: We added EV charger installation this year. That's becoming a big part of our business. Also solar panel electrical tie-in.
+Rep: How should the agent introduce itself?
+Client: "You've reached Bright Line Electrical. I'm the virtual assistant here to help direct your call. What can I do for you?"
+Rep: Transfer protocol for emergencies?
+Client: Warm transfer. Tell the on-call electrician the caller's name and the nature of the issue before connecting.
+Rep: ConnectWise integration — what fields do you need captured per call?
+Client: Site name, contact name, phone number, issue description, and whether it's commercial or residential. Those five.
+Rep: Transfer failure?
+Client: Tell them an electrician will call back within 30 minutes. Not 15, not 20 — 30. We've had complaints about under-promising.
+Rep: Anything else?
+Client: The AI should never attempt to troubleshoot electrical issues. Even basic advice. Safety liability.
+Rep: Absolutely, we'll make sure that's in the configuration.
+Client: Great, looking forward to going live.

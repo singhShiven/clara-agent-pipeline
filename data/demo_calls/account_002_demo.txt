@@ -1,0 +1,18 @@
+Rep: Hi, can you give me a quick overview of your business?
+Client: Yeah, we're Apex Climate Control. We do HVAC maintenance, repair, and installation for residential and light commercial. Based in Austin, Texas.
+Rep: How many calls do you get roughly per day?
+Client: Probably 20 to 25. Busier in summer and winter obviously.
+Rep: What kinds of calls come in most?
+Client: Scheduling tune-ups and annual maintenance, broken AC units in summer, no heat calls in winter. The no-heat ones especially we treat as urgent if there are elderly people or children in the home.
+Rep: So that's your emergency definition — no heat with vulnerable people?
+Client: Right. Also total AC failure in extreme heat, above 100 degrees. Those are our emergencies.
+Rep: What happens with those emergency calls?
+Client: We have a technician on call. The number is 512-555-0231. They take over from there.
+Rep: And routine scheduling?
+Client: Goes to our office line, 512-555-0210. Office is open Monday through Friday 7:30 AM to 6 PM and Saturday 8 AM to noon.
+Rep: Do you have an address?
+Client: 1102 South Lamar Boulevard, Austin, TX 78704.
+Rep: Any software systems we should know about?
+Client: We use Housecall Pro for scheduling and invoicing. We'd love the AI to at least collect the job type and customer details so our dispatcher can log it.
+Rep: After hours for non-emergencies?
+Client: Just take a message. Name, number, and what's going on. We call back first thing.

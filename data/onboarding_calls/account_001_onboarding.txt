@@ -1,0 +1,22 @@
+Rep: Welcome to the onboarding call for ProFire Solutions. We want to nail down the final details before we go live.
+Client: Perfect, I've got our ops manager Sarah on the call too.
+Rep: Great. Let's confirm business hours first.
+Client: Monday through Friday, 8 AM to 5 PM. We're closed weekends entirely except for emergencies.
+Rep: And your emergency line — still 312-555-0174?
+Client: Actually we updated that. The new on-call number is 312-555-0188. Please use that one.
+Rep: Got it, updating now. And the scheduling line?
+Client: Still 312-555-0199. That hasn't changed.
+Rep: Can you walk me through what you want the agent to say when it greets a caller?
+Client: Something like — "Thank you for calling ProFire Solutions, your fire and life safety partner. How can we help you today?" Keep it professional.
+Rep: For warm transfers — do you want the agent to announce the caller before connecting?
+Client: Yes, always a warm transfer. The agent should say something like "I have a customer with an emergency, connecting you now" before patching through.
+Rep: And if the transfer fails?
+Client: Log it and tell the caller someone will call back within 15 minutes for emergencies.
+Rep: What about your ServiceTitan integration — any specific fields you need captured?
+Client: We need caller name, phone number, address, and issue type. Those four go into ServiceTitan for every call.
+Rep: Are there any new service categories we should add since the demo?
+Client: Yes — we recently added backflow testing and fire extinguisher servicing. Add those to the list.
+Rep: Got it. Any changes to the after-hours flow?
+Client: One addition. If someone calls after hours about a non-emergency inspection, the AI should collect the property address too, not just name and phone. We need it for scheduling.
+Rep: Perfect. I think we have everything. We'll build the v2 configuration and send it for your review.
+Client: Sounds great, thank you.

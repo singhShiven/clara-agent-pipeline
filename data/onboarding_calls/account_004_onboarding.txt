@@ -1,0 +1,20 @@
+Rep: Welcome back, AquaGuard. Let's finalise everything today.
+Client: Ready. We also decided on Jobber — went live last week actually.
+Rep: Great, so we'll add Jobber as your integration. Emergency number — still 602-555-0420?
+Client: Yes, same number.
+Rep: Office hours — still Monday through Friday 7 AM to 4 PM?
+Client: We're adding half-day Saturday now. 8 AM to noon on Saturdays starting next month.
+Rep: Got it. Services — anything to add?
+Client: We added monitoring contracts. And we're now doing kitchen hood suppression systems, not just sprinklers.
+Rep: For the greeting, any preferences?
+Client: "Thank you for calling AquaGuard Sprinkler Systems. I'm your virtual assistant. Is this about an emergency or can I help you schedule a service?"
+Rep: For Jobber integration, what data do you need per call?
+Client: Customer name, phone number, property address, system type — wet pipe, dry pipe, halon, kitchen hood — and a brief description. Five fields.
+Rep: Warm or cold transfer for emergencies?
+Client: Warm. Tell the on-call tech the address before connecting. They need to know where they're going.
+Rep: Transfer failure?
+Client: Tell the caller our emergency tech will call back within 15 minutes and to stay on the property if it's a leak situation.
+Rep: Any updates to how after-hours non-emergency should be handled?
+Client: Actually, yes. For after-hours inspection requests specifically, the AI should ask which day of the week they prefer so we can pre-fill the Jobber calendar.
+Rep: Perfect. I think we're set.
+Client: Thank you, looking forward to going live.

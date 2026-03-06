@@ -1,0 +1,28 @@
+{
+  "account_id": "account_002",
+  "version": "v2",
+  "generated_at": "2026-03-06T07:36:37.204036Z",
+  "company_name": "Apex Climate Control",
+  "business_hours": "Monday through Thursday 7:30 AM to 6 PM",
+  "office_address": "1102 South Lamar Boulevard, Austin, TX 78704",
+  "services_supported": [
+    "HVAC maintenance",
+    "emergency response",
+    "new installation"
+  ],
+  "emergency_definition": "Client: So our official policy is: no heat when outdoor temps are below 40 degrees, or AC failure when temps are above 95 degrees.",
+  "emergency_routing_rules": "512-555-0231",
+  "non_emergency_routing_rules": "512-555-0210",
+  "call_transfer_rules": [
+    "How can I help you today?\"\nRep: For call transfers, warm or cold?",
+    "For emergencies, say \"I have a customer with a heating or cooling emergency, transferring you now.\"\nRep: And transfer failure?"
+  ],
+  "integration_constraints": [
+    "Client: We use Housecall Pro for scheduling and invoicing.",
+    "Rep: What data should we collect for Housecall Pro logging?"
+  ],
+  "after_hours_flow_summary": "Client: On-call tech number is still 512-555-0231. Client: Tell them our on-call dispatcher will call back within 20 minutes. Any restrictions on call types the AI shouldn't handle?",
+  "office_hours_flow_summary": "Rep: Office hours, any updates?",
+  "questions_or_unknowns": [],
+  "notes": []
+}

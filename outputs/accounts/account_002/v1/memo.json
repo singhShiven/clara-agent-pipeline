@@ -1,0 +1,26 @@
+{
+  "account_id": "account_002",
+  "version": "v1",
+  "generated_at": "2026-03-06T07:36:37.204036Z",
+  "company_name": "Apex Climate Control",
+  "business_hours": "Monday through Friday 7:30 AM to 6 PM",
+  "office_address": "1102 South Lamar Boulevard, Austin, TX 78704",
+  "services_supported": [
+    "HVAC maintenance",
+    "emergency response",
+    "new installation"
+  ],
+  "emergency_definition": "The no-heat ones especially we treat as urgent if there are elderly people or children in the home.",
+  "emergency_routing_rules": null,
+  "non_emergency_routing_rules": "512-555-0210",
+  "call_transfer_rules": [],
+  "integration_constraints": [
+    "Client: We use Housecall Pro for scheduling and invoicing."
+  ],
+  "after_hours_flow_summary": "Client: We have a technician on call. Rep: After hours for non-emergencies?",
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "Missing: emergency_routing_rules \u2014 not found in transcript. Please confirm."
+  ],
+  "notes": []
+}

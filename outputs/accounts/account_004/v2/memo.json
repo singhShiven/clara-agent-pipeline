@@ -1,0 +1,36 @@
+{
+  "account_id": "account_004",
+  "version": "v2",
+  "generated_at": "2026-03-06T07:36:37.217498Z",
+  "company_name": "adding half-day Saturday now",
+  "business_hours": "Monday through Friday, 7 AM to 4 PM",
+  "office_address": "8900 East Thomas Road, Scottsdale, AZ 85251",
+  "services_supported": [
+    "sprinkler inspection",
+    "sprinkler repair",
+    "emergency response",
+    "new installation",
+    "monitoring"
+  ],
+  "emergency_definition": "Client: Tell the caller our emergency tech will call back within 15 minutes and to stay on the property if it's a leak situation.",
+  "emergency_routing_rules": "602-555-0420",
+  "non_emergency_routing_rules": "602-555-0401",
+  "call_transfer_rules": [
+    "Rep: Warm or cold transfer for emergencies?",
+    "Tell the on-call tech the address before connecting.",
+    "Rep: Transfer failure?",
+    "Client: Thank you, looking forward to going live."
+  ],
+  "integration_constraints": [
+    "Client: We're looking at Jobber but haven't committed yet.",
+    "Right now it's mostly spreadsheets and a shared calendar.",
+    "We also decided on Jobber \u2014 went live last week actually.",
+    "Rep: Great, so we'll add Jobber as your integration.",
+    "Is this about an emergency or can I help you schedule a service?\"\nRep: For Jobber integration, what data do you need per call?",
+    "For after-hours inspection requests specifically, the AI should ask which day of the week they prefer so we can pre-fill the Jobber calendar."
+  ],
+  "after_hours_flow_summary": "Tell the on-call tech the address before connecting. Rep: Any updates to how after-hours non-emergency should be handled? For after-hours inspection requests specifically, the AI should ask which day of the week they prefer so we can pre-fill the Jobber calendar.",
+  "office_hours_flow_summary": "Rep: Office hours \u2014 still Monday through Friday 7 AM to 4 PM?",
+  "questions_or_unknowns": [],
+  "notes": []
+}

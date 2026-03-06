@@ -1,0 +1,33 @@
+{
+  "account_id": "account_003",
+  "version": "v2",
+  "generated_at": "2026-03-06T07:36:37.210241Z",
+  "company_name": "the Bright Line Electrical onboarding",
+  "business_hours": "Monday through Friday, 7 AM to 4:30 PM",
+  "office_address": "3355 Brighton Boulevard, Denver, CO 80216",
+  "services_supported": [
+    "electrical repair",
+    "emergency response",
+    "new installation"
+  ],
+  "emergency_definition": "Client: A full electrical outage at a commercial building, or any situation where someone reports sparks, burning smell, or an electrical fault that could cause fire or injury.",
+  "emergency_routing_rules": "720-555-0340",
+  "non_emergency_routing_rules": "720-555-0301",
+  "call_transfer_rules": [
+    "Client: We use ConnectWise Manage for job management.",
+    "What can I do for you?\"\nRep: Transfer protocol for emergencies?",
+    "Client: Warm transfer.",
+    "Tell the on-call electrician the caller's name and the nature of the issue before connecting.",
+    "Rep: ConnectWise integration \u2014 what fields do you need captured per call?",
+    "Rep: Transfer failure?",
+    "Client: Great, looking forward to going live."
+  ],
+  "integration_constraints": [
+    "Client: We use ConnectWise Manage for job management.",
+    "Rep: ConnectWise integration \u2014 what fields do you need captured per call?"
+  ],
+  "after_hours_flow_summary": "Tell the on-call electrician the caller's name and the nature of the issue before connecting.",
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [],
+  "notes": []
+}

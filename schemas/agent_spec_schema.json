@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AgentSpec",
+  "description": "Retell AI voice agent configuration specification.",
+  "type": "object",
+  "required": ["account_id", "version", "agent_name", "system_prompt"],
+  "properties": {
+    "account_id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string",
+      "enum": ["v1", "v2"]
+    },
+    "agent_name": {
+      "type": "string",
+      "description": "Display name of the configured agent"
+    },
+    "voice_style": {
+      "type": "string",
+      "description": "Descriptive voice style guidance for the TTS provider"
+    },
+    "language": {
+      "type": "string",
+      "default": "en-US"
+    },
+    "system_prompt": {
+      "type": "string",
+      "description": "Full system prompt to be loaded into the Retell agent"
+    },
+    "variables": {
+      "type": "object",
+      "description": "Key business variables injected into the agent at runtime"
+    },
+    "call_transfer_protocol": {
+      "type": "object",
+      "properties": {
+        "emergency_transfer_target":     { "type": ["string", "null"] },
+        "non_emergency_transfer_target": { "type": ["string", "null"] },
+        "transfer_style":                { "type": "string", "enum": ["warm", "cold"] },
+        "transfer_rules":                { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "transfer_failure_protocol": {
+      "type": "object",
+      "properties": {
+        "action":           { "type": "string" },
+        "agent_response":   { "type": "string" },
+        "escalation":       { "type": "string" }
+      }
+    },
+    "max_call_duration_seconds": {
+      "type": "integer",
+      "default": 600
+    },
+    "silence_timeout_seconds": {
+      "type": "integer",
+      "default": 10
+    },
+    "generated_from_memo_version": {
+      "type": ["string", "null"]
+    }
+  }
+}

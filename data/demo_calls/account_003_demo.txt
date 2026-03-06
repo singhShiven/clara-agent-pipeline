@@ -1,0 +1,18 @@
+Rep: Thanks for joining the demo. Tell me about your business.
+Client: We're Bright Line Electrical, commercial electrical contractor, mostly service work and inspections. We operate in the Denver metro area.
+Rep: What kinds of calls come in?
+Client: Inspection scheduling is the big one. Then service calls for things like tripped breakers, panel issues, wiring faults. We also get emergency calls when there's a full power outage at a commercial site.
+Rep: How do you define emergencies?
+Client: A full electrical outage at a commercial building, or any situation where someone reports sparks, burning smell, or an electrical fault that could cause fire or injury. Those are immediate.
+Rep: What's the routing for those?
+Client: We have an emergency line, 720-555-0340. That goes to our senior electrician on call.
+Rep: And for inspections and routine service?
+Client: Office number is 720-555-0301. We're open Monday through Friday, 7 AM to 4:30 PM.
+Rep: Address?
+Client: 3355 Brighton Boulevard, Denver, CO 80216.
+Rep: Any software you're using?
+Client: We use ConnectWise Manage for job management. It's fairly customised for electrical work.
+Rep: After-hours calls?
+Client: Same approach — emergency gets routed, everything else we take a message and call back. Nothing complicated.
+Rep: Is there anything the AI should avoid saying or doing?
+Client: Don't quote prices. Don't estimate timelines. Just collect info and route or take a message.

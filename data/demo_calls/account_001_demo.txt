@@ -1,0 +1,19 @@
+Rep: Hi there, thanks for taking the time to chat with us today. Can you tell me a bit about your company?
+Client: Sure, we are ProFire Solutions, we've been doing fire alarm and sprinkler work in the Chicago area for about 12 years.
+Rep: Great. And what does your typical call volume look like?
+Client: We get probably 30 to 40 inbound calls a day. Mix of inspections, service calls, and unfortunately a fair number of emergencies.
+Rep: What counts as an emergency for your team?
+Client: Anything with an active fire alarm, a burst sprinkler pipe, or a suppression system that's gone offline. Those we treat as life safety issues immediately.
+Rep: How do you handle those currently?
+Client: We have an on-call dispatcher at 312-555-0174. All emergency calls go straight to them, day or night.
+Rep: And non-emergencies? Inspection bookings and that kind of thing?
+Client: Those go to our scheduling line, which is 312-555-0199. That's handled during business hours, Monday through Friday, 8 AM to 5 PM.
+Rep: Where are you based?
+Client: Our office is at 4820 N. Clark Street, Chicago, IL 60640.
+Rep: Do you use any job management software we should know about?
+Client: We're on ServiceTitan. All our jobs are logged there. We'd want anything integrated to push data into ServiceTitan.
+Rep: Got it. And for after-hours non-emergency calls, what should happen?
+Client: Take a message, get their name and number, and tell them we'll call back the next business day. We don't need the AI handling anything complex after hours.
+Rep: Makes sense. One last thing — any call types you specifically want the AI to NOT handle?
+Client: Yeah, anything involving insurance claims or billing disputes. Route those to our office manager directly.
+Rep: Perfect. That's really helpful, thank you.

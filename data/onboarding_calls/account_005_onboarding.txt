@@ -1,0 +1,22 @@
+Rep: Welcome to the Sentinel Fire and Safety onboarding. Let's confirm everything.
+Client: Good to go. I've got our operations director on the call as well.
+Rep: Let's start with emergency routing. Still 404-555-0560?
+Client: Correct. That's our 24/7 dispatch and it won't change.
+Rep: Office line and hours?
+Client: Office line 404-555-0540. Hours are Monday through Friday 8 AM to 5 PM. No changes.
+Rep: Services — anything new since the demo?
+Client: We added portable fire extinguisher sales and servicing. Also special hazard suppression — clean agent systems for server rooms. Those are new.
+Rep: Any changes to the emergency definition?
+Client: One addition — generator failure at a facility now counts as an emergency if it affects the fire protection system. We've had a few of those.
+Rep: How should the agent greet callers?
+Client: "Thank you for calling Sentinel Fire and Safety, protecting Atlanta since 2003. How can I help you today?"
+Rep: For FieldEdge integration — what fields are required per call?
+Client: Account name, site address, contact name, phone number, service category, and priority level — emergency or routine.
+Rep: Transfer protocol?
+Client: Warm transfer for emergencies. The agent should say "I have a caller reporting a fire safety emergency at [address], connecting you now."
+Rep: Transfer failure for emergencies?
+Client: Apologise and confirm that our dispatcher will call back within 10 minutes. We've got a fast SLA on emergencies.
+Rep: For the compliance and AHJ calls you mentioned — any update on routing?
+Client: Yes. The compliance officer now has a direct line: 404-555-0555. Route AHJ-related and code compliance calls there during business hours.
+Rep: Perfect. We'll have your v2 config ready by end of the week.
+Client: Excellent, thank you.

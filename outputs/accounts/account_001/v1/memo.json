@@ -1,0 +1,26 @@
+{
+  "account_id": "account_001",
+  "version": "v1",
+  "generated_at": "2026-03-06T07:36:37.195085Z",
+  "company_name": "ProFire Solutions",
+  "business_hours": "Monday through Friday, 8 AM to 5 PM",
+  "office_address": null,
+  "services_supported": [
+    "fire alarm inspection",
+    "emergency response"
+  ],
+  "emergency_definition": "Those we treat as life safety issues immediately.",
+  "emergency_routing_rules": "312-555-0174",
+  "non_emergency_routing_rules": "312-555-0199",
+  "call_transfer_rules": [],
+  "integration_constraints": [
+    "Client: We're on ServiceTitan.",
+    "We'd want anything integrated to push data into ServiceTitan."
+  ],
+  "after_hours_flow_summary": "Client: We have an on-call dispatcher at 312-555-0174. And for after-hours non-emergency calls, what should happen? We don't need the AI handling anything complex after hours.",
+  "office_hours_flow_summary": "That's handled during business hours, Monday through Friday, 8 AM to 5 PM.",
+  "questions_or_unknowns": [
+    "Missing: office_address \u2014 not found in transcript. Please confirm."
+  ],
+  "notes": []
+}
